@@ -1,0 +1,9 @@
+name: ai-lab-g10-step2-alireza
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - jupyter
